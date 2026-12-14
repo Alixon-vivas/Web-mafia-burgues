@@ -1,0 +1,6 @@
+{
+  "name": "Mafia Burger — Hamburguesas Artesanales de Autor",
+  "description": "Sitio oficial de Mafia Burger en Agustín Codazzi, Cesar, Colombia. Hamburguesas artesanales de autor, salsa de vino tinto y panela, reservas, pedidos en línea y gestión visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
